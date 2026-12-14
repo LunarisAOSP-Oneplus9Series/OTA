@@ -4,13 +4,13 @@
       "maintainer": "flashedfiber",
       "oem": "oneplus",
       "device": "lemonadep",
-      "filename": "Lunaris-AOSP-lemonadep-UNOFFICIAL-3.13-GMS-2026120308.zip",
+      "filename": "Lunaris-AOSP-lemonadep-UNOFFICIAL-3.14-GMS-2026120920.zip",
       "download": "https://pixeldrain.tech/d/eVt6qsjC",
-      "md5": "",
-      "sha256": "1790392d19fc4b97562fbe50946df78432f8cde121de592d5ffc3f8324d442e6",
-      "size": 2969188556,
-      "version": "3.13",
-      "note": "OOS Cam , MEMC Levion kernel built-in. Thanks alot to Tony (varakumar) for his work on device trees and Superjammy as always. "
+      "md5": "26d27f47afb61ec0c338fa10e5de37fe",
+      "sha256": "e6570b3092f4b2151d03ed7d2b68f37ffa7375ec733508a6eda7eeda9f0a058b",
+      "size": 2961849021,
+      "version": "3.14",
+      "note": ""
     }
   ]
 }

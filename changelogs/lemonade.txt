@@ -1,4 +1,16 @@
 Changelog
+10/12/2026
+
+Device Changelog
+- Updated to version 3.14
+- Fixed MEMC quick settings tile long press address
+- Fixed Dolby not working properly
+
+Known issues:
+- MEMC is inconsistent (mostly works but sometimes fails)
+
+=========
+
 
 03/12/2026
 
