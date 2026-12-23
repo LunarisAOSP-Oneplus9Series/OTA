@@ -11,20 +11,6 @@
       "sha256": "e6570b3092f4b2151d03ed7d2b68f37ffa7375ec733508a6eda7eeda9f0a058b",
       "size": 2961849021,
       "version": "3.14",
-      "os_patch_level": "",
-      "os_sdk_level": 36,
-      "buildtype": "",
-      "forum": "",
-      "gapps": "yes",
-      "firmware": "",
-      "modem": "",
-      "bootloader": "",
-      "recovery": "",
-      "paypal": "",
-      "telegram": "",
-      "dt": "https://github.com/LunarisAOSP-Oneplus9Series/android_device_oneplus_lemonadep",
-      "common-dt": "https://github.com/LunarisAOSP-Oneplus9Series/android_device_oneplus_sm8350-common",
-      "kernel": "https://github.com/LunarisAOSP-Oneplus9Series/android_kernel_oneplus_sm8350",
       "note": ""
     }
   ]
