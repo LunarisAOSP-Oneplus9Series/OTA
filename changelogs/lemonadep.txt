@@ -2,13 +2,13 @@ Changelog
 26/12/2026
 
 Device Changelog
-- New: LTPO - screen refresh rate changes by itself to save battery (experimental)
+- New: LTPO - auto refresh rate to save battery (experimental)
 - New: Pixel Launcher
-- MEMC (smooth video) now keeps working in the background and responds faster
+- MEMC (smooth video) now works in the background and responds faster
 - New: Smart 5G - uses 4G when your screen is off to save battery
 - New: Dual Wi-Fi - stay connected to two Wi-Fi networks at once
 - New: camera extension support for apps
-- Network Band Locking: new Auto mode, and turning a lock off now works properly
+- Band Locking: new Auto mode, and turning it off now works
 - Fixed crash when tapping the Audio Sharing tile
 - Fixed long press on quick settings tiles opening the wrong page
 - Better auto-brightness in the dark and better screen colors in bright light
@@ -16,7 +16,7 @@ Device Changelog
 - Better heat management
 - Updated Levion Kernel
 - Fixed many small bugs
-- Updated to Lunaris 3.15 (source changelog is in the official group: https://t.me/lunaris_hub)
+- Updated to Lunaris 3.15 (source changelog: https://t.me/lunaris_hub)
 
 =========
 
