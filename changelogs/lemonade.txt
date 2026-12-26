@@ -2,15 +2,16 @@ Changelog
 26/12/2026
 
 Device Changelog
-- Updated Lunaris source to version 3.15 (check official group for source changelog: https://t.me/lunaris_hub)
-- Added Smart 5G and Dual Wi-Fi
-- Added camera extension support for apps
-- Added Auto profile to Network Band Locking and fixed locks that stayed on
-- Fixed Audio Sharing tile crash
-- Fixed quick settings tiles opening the wrong page on long press
-- Improved auto-brightness in low light and white balance in high light
-- Improved background memory cleanup
-- Better thermals
+- Updated to Lunaris 3.15 (source changelog is in the official group: https://t.me/lunaris_hub)
+- New: Smart 5G - uses 4G when your screen is off to save battery
+- New: Dual Wi-Fi - stay connected to two Wi-Fi networks at once
+- New: camera extension support for apps
+- Network Band Locking: new Auto mode, and turning a lock off now works properly
+- Fixed crash when tapping the Audio Sharing tile
+- Fixed long press on quick settings tiles opening the wrong page
+- Better auto-brightness in the dark and better screen colors in bright light
+- Apps in the background use memory better
+- Better heat control
 - Updated Levion Kernel
 - Fixed many small bugs
 
