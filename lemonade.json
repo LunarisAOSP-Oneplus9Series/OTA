@@ -4,13 +4,13 @@
       "maintainer": "T๏иy",
       "oem": "oneplus",
       "device": "lemonade",
-      "filename": "Lunaris-AOSP-lemonade-UNOFFICIAL-3.14-GMS-2026121018.zip",
-      "download": "https://pixeldrain.tech/d/eVt6qsjC",
-      "timestamp": 1796925600,
-      "md5": "388ec1e43003752d0ed2fb8a54d8e3f2",
-      "sha256": "f566f6407da0a0cededd5e6bb7206fea916fe0ffc249af57f442ba024bb48199",
-      "size": 2965158611,
-      "version": "3.14",
+      "filename": "Lunaris-AOSP-lemonade-UNOFFICIAL-3.15-GMS-2026122613.zip",
+      "download": "https://pixeldrain.com/api/filesystem/eVt6qsjC/Builds/lemonade/Lunaris-AOSP-lemonade-UNOFFICIAL-3.15-GMS-2026122613.zip",
+      "timestamp": 1798290000,
+      "md5": "dfa50be07335d3355f9233e389b8e495",
+      "sha256": "bd4c88a0111a15767c87b7f82700bf371f4647000c6acb3e72999b953537e8bf",
+      "size": 2802052582,
+      "version": "3.15",
       "note": ""
     }
   ]
